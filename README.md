@@ -17,9 +17,14 @@ browser/Exchange/save/model results. **No actual browser opened or live OAuth
 request occurred in this GIF.** The earlier copy-link recording is not used.
 
 - Current Shell SHA-256: `36570ba25ce55ce68120cd2f788fa44bd92510786dc76a829381738fde4b7feb`.
-- GIF: 803×584, 13.65 seconds, 273 frames; real capture timing with explicit
-  fixture delays, no browser screenshot inserted and no pixel redaction.
-- GIF SHA-256: `1c8904fac880c0aae31fa3568c1b72b97a5fd653f7ad533d8155e6fd01f94a54`.
+- GIF: 803×584, 13.65 seconds, 13 encoded frames, 121,097 bytes. Lossless
+  optimization merges repeated frames with their original delays; resolution,
+  visible pixels and playback timing are unchanged. The original 273-frame
+  GIF was 4,796,738 bytes; reduction is **97.48%**. Decoded RGBA images match
+  at every 0.01 second over the complete playback. No browser screenshot
+  inserted, no pixel redaction and no new recording.
+- Published GIF SHA-256: `d7ec841920dad24497cb2a29d3f09a5c5d4fe06776eab51029e1ac0726ab6b70`.
+- Original GIF SHA-256: `1c8904fac880c0aae31fa3568c1b72b97a5fd653f7ad533d8155e6fd01f94a54`.
 - Original cast SHA-256: `2af3b20962370406ebd0392c0399c120374e15a7c8c67d57833df8691bc7ae73`.
 - One login task, one original-question continuation, zero confirmation events;
   exit 0, private HOME removed, zero owned processes remaining.

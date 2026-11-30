@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "current_pr_head": "d37483c4d612827332229bac10264924ec2c6c9f",
+  "classification": "historical-real-preproduction-not-current-head-live-acceptance",
+  "input_digest": "sha256:b5f6a194fbcf96463de1c7e5ba74c7832f06aa4401995432b1d97a713b6e13af",
+  "core_sha256": "a3eb7b714afd45cca19cca3bfbda41d4770edc178c26a9db33a87c697543ae11",
+  "private_fields_omitted": [
+    "account_identifiers",
+    "private_paths",
+    "request_identifiers",
+    "credentials",
+    "message_bodies"
+  ],
+  "readbacks": [
+    {
+      "scenario": "isolated-main-first-grant-sts-sse",
+      "source_receipt_sha256": "6f30f126801be9958f1699d66faa20aaa759fc76e62b7bf7ee7a30eef0cc9405",
+      "captured_at": "2026-11-27T23:19:00+08:00",
+      "account_binding_matched": true,
+      "generation": 1,
+      "model_requests": 1,
+      "provider_completed_successfully": true,
+      "output_tokens": 2,
+      "raw_model_events_archived": false,
+      "exact_reply_match_verified": false
+    },
+    {
+      "scenario": "isolated-ram-first-grant-sts-sse",
+      "source_receipt_sha256": "c7594f2419479430884d12340a2c3b764249daa974a9db478da7dc2968be0593",
+      "captured_at": "2026-11-28T00:12:34+08:00",
+      "account_binding_matched": true,
+      "generation": 1,
+      "model_requests": 1,
+      "model_success": true,
+      "message_stop": true,
+      "assistant_nonempty": true,
+      "reply_matches_ok": true,
+      "original_states_unchanged": true,
+      "revoke_requested": false,
+      "old_tokens_used": false
+    },
+    {
+      "scenario": "same-account-relogin",
+      "source_receipt_sha256": "9e59352e13a98c472a84c431932a05f03dcc624255a93cec6e26fd663c47d617",
+      "source_result": "passed",
+      "frames": [
+        "waiting",
+        "saving",
+        "done"
+      ],
+      "predicates": {
+        "same_account_confirmation_skipped": true,
+        "owning_account_unchanged": true,
+        "generation_before": 1,
+        "generation_after": 2,
+        "model_requests": 0
+      }
+    },
+    {
+      "scenario": "different-account-precommit-cancel-old-login-renewal",
+      "source_receipt_sha256": "2d7fb54c3f141b82a6fc56a3f10b740f37c2ba7d67ca2c5ebee84b1c603b8569",
+      "source_result": "passed",
+      "original_confirmation_page_was_present": true,
+      "predicates": [
+        {
+          "step": "old_login_before_candidate",
+          "success": true,
+          "message_stop": true,
+          "reply_present": true,
+          "event_count": 8
+        },
+        {
+          "candidate_cancelled_before_commit": true,
+          "original_state_byte_identical": true,
+          "candidate_model_requests": 0,
+          "revoke_requested": false
+        },
+        {
+          "step": "same_old_login_after_candidate_cancel",
+          "success": true,
+          "message_stop": true,
+          "reply_present": true,
+          "event_count": 8
+        },
+        {
+          "same_old_pointer_retained": true,
+          "old_login_survives_candidate_cancel": true,
+          "generation": 2
+        }
+      ]
+    },
+    {
+      "scenario": "old-complete-candidate-active-state-read-and-new-renewal",
+      "source_receipt_sha256": "f4b4d90b83b22fcbda8cadafa55ff49241d312d7f2161e7dec0afe156be59ba9",
+      "source_result": "passed",
+      "predicates": [
+        {
+          "old_full_binary_read_success": true,
+          "current_active_state_byte_identical": true,
+          "old_oauth_source": "oauth_active",
+          "old_model_requests": 0
+        },
+        {
+          "new_generation_renews_after_legacy_read": true,
+          "active_generation": 2,
+          "assistant_nonempty": true,
+          "reply_matches_expected_ok": true,
+          "model_requests": 1,
+          "state_byte_identical_after_model": true
+        }
+      ]
+    }
+  ]
+}

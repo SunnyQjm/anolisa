@@ -1,0 +1,32 @@
+Current PR head: d37483c4d612827332229bac10264924ec2c6c9f
+Existing passed cases only; selected public result lines, not full logs or new test runs.
+
+Source: https://github.com/agentic-os-org/ANOLISA/actions/runs/46382356432/job/141726113007
+Original downloaded log SHA-256: 6963e3e1b7d7b2cd5b850b2e1dcfef0df720e4443e070c69bbee0391ab718513
+2026-11-30T08:43:52.6116118Z test provider::sysom::oauth::client::tests::untrusted_endpoints_are_rejected_without_test_override ... ok
+2026-11-30T08:43:54.2879634Z test provider::sysom::oauth::manager::tests::concurrent_requests_share_one_refresh_per_generation ... ok
+2026-11-30T08:43:54.5196785Z test provider::sysom::oauth::manager::tests::refresh_success_only_updates_sts_and_never_rotates_the_slot ... ok
+2026-11-30T08:43:54.5569306Z test provider::sysom::oauth::store::tests::commit_plan_readback_distinguishes_original_candidate_and_superseded_state ... ok
+2026-11-30T08:43:54.8378889Z test provider::sysom::oauth_provider_tests::expired_sts_invalidates_and_the_next_request_refreshes_without_replay ... ok
+2026-11-30T08:44:04.6130713Z test auth::oauth::tests::resume_requires_both_generation_and_local_domain ... ok
+2026-11-30T08:44:05.7748916Z test compaction::engine::tests::persisted_oauth_history_never_compacts_under_a_different_source ... ok
+2026-11-30T08:44:20.0366526Z test oauth_login::tests::remote_session_cannot_start_browser_login ... ok
+2026-11-30T08:44:20.0533643Z test oauth_wiring_tests::without_oauth_selection_legacy_priorities_are_unchanged ... ok
+2026-11-30T08:44:20.1814744Z test oauth_login::task::subprocess_tests::private_subprocess_real_task_confirms_or_cancels_without_leaks ... ok
+2026-11-30T08:45:29.9412527Z test auth::oauth_task::terminal_tests::cancellation_and_late_saving_use_the_final_commit_facts ... ok
+2026-11-30T08:45:29.9733734Z test auth::oauth_task::terminal_tests::late_done_during_failure_reports_the_saved_login_without_replaying ... ok
+2026-11-30T08:45:40.6169992Z test runtime::guide::tests::oauth_unknown_commit_reference_survives_guide_management_reopening ... ok
+
+Source: https://github.com/agentic-os-org/ANOLISA/actions/runs/46382356432/job/141726113008
+Original downloaded log SHA-256: fcaf4b210d0817fd179f80a767ad94ec5a5cb50ce8945072d7f35031788eed3a
+2026-11-30T08:44:19.7958136Z test auth_oauth::first_use_oauth_cancel_retains_question_with_explicit_agent_retry_instructions ... ok
+2026-11-30T08:44:21.0859511Z test auth_oauth::first_use_picker_does_not_start_browser_before_selection ... ok
+2026-11-30T08:44:23.6008532Z test auth_oauth::first_use_private_oauth_task_authorizes_once_and_resumes_original_question ... ok
+2026-11-30T08:44:23.6341670Z test auth_oauth::first_use_private_oauth_task_any_account_completes_without_prompt ... ok
+2026-11-30T08:44:23.9242559Z test auth_oauth::first_use_configure_model_continues_original_question_once ... ok
+2026-11-30T08:44:24.7225470Z test auth_oauth::first_use_private_oauth_task_reselection_waits_for_cleanup ... ok
+2026-11-30T08:44:24.8919787Z test auth_oauth::management_private_oauth_task_authorizes_without_sending_a_question ... ok
+2026-11-30T08:44:25.8597378Z test auth_oauth::remote_first_use_cancels_without_authorizing_or_sending ... ok
+2026-11-30T08:44:26.3401289Z test auth_oauth::first_use_oauth_known_precommit_failure_does_not_create_an_unknown_save_gate ... ok
+2026-11-30T08:44:27.5217719Z test auth_oauth::first_use_oauth_unknown_commit_only_resolves_the_original_reference_without_replay ... ok
+2026-11-30T08:44:56.8430463Z test auth_oauth::first_use_oauth_failure_keeps_safe_categories_and_actionable_guidance ... ok
